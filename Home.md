@@ -1,0 +1,3 @@
+Welcome to the fursuit wiki!
+
+This project is for controlling the leds inside my fursuit. I'll document essential things (mostly for me) like status indicators, modes and more...
